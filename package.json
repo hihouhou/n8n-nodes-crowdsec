@@ -35,7 +35,7 @@
 	"devDependencies": {
 		"@types/node": "^18.19.0",
 		"copyfiles": "^2.4.1",
-		"n8n-workflow": "^1.55.0",
+		"n8n-workflow": "1.120.14",
 		"typescript": "^5.3.3"
 	},
 	"n8n": {
